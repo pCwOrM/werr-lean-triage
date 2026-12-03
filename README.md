@@ -166,6 +166,15 @@ python3 src/live_436_benchmark.py \
 
 ---
 
+## 6. Ecosystem Lean 4 Proof Corpus (`10 Suites · 764 Theorems · 0 sorry`)
+
+`werr-lean-triage` sits inside the broader **WERR / Dagli Lab Lean 4 Formal Verification Corpus** (**`10` verified suites, `63` files, `764` kernel-checked theorems/lemmas, `0` real `sorry`** — tracked in [`docs/LEAN4_ECOSYSTEM_PROOFS.md`](docs/LEAN4_ECOSYSTEM_PROOFS.md) and [`data/lean4_theorem_registry.json`](data/lean4_theorem_registry.json)), including:
+- **GDT `v3.1.0` (`pCwOrM/general-divisor-theorem`):** `82` theorems/lemmas (`18/18` automated `#print axioms` CI gate, Zenodo `10.5281/zenodo.24663045`, `arXiv:submit/8445788 [cs.LO]`).
+- **GAP → Lean 4 (`pCwOrM` Phase 1–2 & `Lexovian` Phase 3 `v0.3.0`):** `75 + 115` theorems/lemmas (`arXiv:2609.38492` & `arXiv:submit/8416655 [cs.LO]`, Zenodo `10.5281/zenodo.24448459`).
+- **Schönhage Tensor (`397` thms, `arXiv:2610.14263`), Werracle Fixed-Point (`41` thms, `arXiv:2609.33066`), Holomorphic Collatz (`20` thms, `arXiv:2611.11641`), 24D Niemeier $A_8^3$ (`15` thms), Güneş Dili (`8` thms), WerreduR (`7` thms), and `werr-pitch-tracker/MatchRV` (`4` thms).**
+
+---
+
 ## License
 
 Licensed under the [Apache License 2.0](LICENSE) (matching the Mathlib4 standard).
