@@ -1,4 +1,4 @@
-# WERR-Lean-Triage: 0-VRAM System-1 Porting & Migration Helper for Lean 4
+# WERR-Lean-Triage: Constant-Storage System-1 Porting & Migration Helper for Lean 4
 
 [![Release v0.4.4](https://img.shields.io/badge/Release-v0.4.4_(17%2F17_Tests)-informational.svg)](https://github.com/pCwOrM/werr-lean-triage/releases/tag/v0.4.4)
 [![Lean 4.36.0 Verified](https://img.shields.io/badge/Lean_4.36.0_Live_Verified-151%2F451_(89.80%25_Zero--LLM)-brightgreen.svg)](reports/live_436_v04_report.md)
@@ -6,7 +6,7 @@
 [![VRAM](https://img.shields.io/badge/VRAM-0_Bytes_(CPU--Only)-purple.svg)](#2-live-lean-v4360-verification-results-v02--v03--v04--v044)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-orange.svg)](LICENSE)
 
-An open-source, zero-VRAM **System-1 diagnostic triage and multi-pass mechanical migration helper** built to accelerate the **Lean `v4.33.1` → `v4.36.0` / Mathlib `v4.36.0`** porting campaign for Levent Alpöge's formalized Riemann Hypothesis archive ([`rohanarun/alpoge-rh-replay`](https://github.com/rohanarun/alpoge-rh-replay)).
+An open-source, constant-storage **System-1 diagnostic triage and multi-pass mechanical migration helper** built to accelerate the **Lean `v4.33.1` → `v4.36.0` / Mathlib `v4.36.0`** porting campaign for Levent Alpöge's formalized Riemann Hypothesis archive ([`rohanarun/alpoge-rh-replay`](https://github.com/rohanarun/alpoge-rh-replay)).
 
 > [!IMPORTANT]
 > **Scientific Scope & Honesty Statement**  
