@@ -166,12 +166,12 @@ python3 src/live_436_benchmark.py \
 
 ---
 
-## 6. Ecosystem Lean 4 Proof Corpus (`10 Suites · 764 Theorems · 0 sorry`)
+## 6. Ecosystem Lean 4 Proof Corpus (`11 Suites · 865 Original + 1,578 External = 2,443 Searchable · 0 sorry`)
 
-`werr-lean-triage` sits inside the broader **WERR / Dagli Lab Lean 4 Formal Verification Corpus** (**`10` verified suites, `63` files, `764` kernel-checked theorems/lemmas, `0` real `sorry`** — tracked in [`docs/LEAN4_ECOSYSTEM_PROOFS.md`](docs/LEAN4_ECOSYSTEM_PROOFS.md) and [`data/lean4_theorem_registry.json`](data/lean4_theorem_registry.json)), including:
-- **GDT `v3.1.0` (`pCwOrM/general-divisor-theorem`):** `82` theorems/lemmas (`18/18` automated `#print axioms` CI gate, Zenodo `10.5281/zenodo.24663045`, `arXiv:submit/8445788 [cs.LO]`).
-- **GAP → Lean 4 (`pCwOrM` Phase 1–2 & `Lexovian` Phase 3 `v0.3.0`):** `75 + 115` theorems/lemmas (`arXiv:2609.38492` & `arXiv:submit/8416655 [cs.LO]`, Zenodo `10.5281/zenodo.24448459`).
-- **Schönhage Tensor (`397` thms, `arXiv:2610.14263`), Werracle Fixed-Point (`41` thms, `arXiv:2609.33066`), Holomorphic Collatz (`20` thms, `arXiv:2611.11641`), 24D Niemeier $A_8^3$ (`15` thms), Güneş Dili (`8` thms), WerreduR (`7` thms), and `werr-pitch-tracker/MatchRV` (`4` thms).**
+`werr-lean-triage` sits inside the broader **WERR / Dagli Lab Lean 4 Formal Verification Corpus** (**`11` verified original suites, `64` files, `865` kernel-checked theorems/lemmas, `0` real `sorry`**, plus **`1,578`** curated external axiom-free reference theorems from `lean-geometry-pde` [659 MIT], `google-deepmind/formal-papers` [630 Apache-2.0, `0 megatheorem`], and `OperatorPhoenix/lean4-standalone-proofs` [289 Apache-2.0/CC-BY-4.0, Phoenix 2026] = **`2,443` searchable** — tracked in [`docs/LEAN4_ECOSYSTEM_PROOFS.md`](docs/LEAN4_ECOSYSTEM_PROOFS.md) and [`data/lean4_theorem_registry.json`](data/lean4_theorem_registry.json)), including:
+- **GDT `v3.1.0` (`pCwOrM/general-divisor-theorem`):** `82` theorems/lemmas (`18/18` automated `#print axioms` CI gate, Zenodo `10.5281/zenodo.24663045`).
+- **GAP → Lean 4 (`pCwOrM` Phase 1–2 `v2.0.1` & `Lexovian` Phase 3 `v0.3.0`):** `100 + 162` theorems/lemmas (`arXiv:2609.38492`, Zenodo `10.5281/zenodo.25019442` & `10.5281/zenodo.24448459`).
+- **Schönhage Tensor (`397` thms, `arXiv:2610.14263`), Werracle Fixed-Point (`41` thms, `arXiv:2609.33066v2`), Single-Seed Procedural XOR (`29` thms, `arXiv:2612.10752`), Holomorphic Collatz (`20` thms, `arXiv:2611.11641`), 24D Niemeier $A_8^3$ (`15` thms), Güneş Dili (`8` thms), WerreduR (`7` thms), and `werr-pitch-tracker/MatchRV` (`4` thms).**
 
 ---
 
